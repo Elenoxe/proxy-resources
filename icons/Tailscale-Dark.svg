@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Tailscale</title>
+  <rect x="5" y="5" width="246" height="246" rx="59.2593" fill="#1E1E1F"/>
+  <g transform="translate(128 128) scale(2.65) translate(-65.5187 -60.5187)" fill="#FFFFFF">
+    <circle cx="45.6297" cy="60.5186" r="6.62966"/>
+    <circle cx="65.5186" cy="60.5186" r="6.62966"/>
+    <circle cx="45.6297" cy="80.4077" r="6.62966" fill="#666666"/>
+    <circle cx="85.4077" cy="80.4077" r="6.62966" fill="#666666"/>
+    <circle cx="65.5186" cy="80.4077" r="6.62966"/>
+    <circle cx="85.4077" cy="60.5186" r="6.62966"/>
+    <circle cx="45.6297" cy="40.6297" r="6.62966" fill="#666666"/>
+    <circle cx="65.5186" cy="40.6297" r="6.62966" fill="#666666"/>
+    <circle cx="85.4077" cy="40.6297" r="6.62966" fill="#666666"/>
+  </g>
+</svg>
